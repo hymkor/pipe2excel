@@ -1,8 +1,6 @@
 module github.com/hymkor/pipe2excel
 
-go 1.23.0
-
-toolchain go1.24.1
+go 1.25.0
 
 require (
 	github.com/go-ole/go-ole v1.3.0
@@ -14,5 +12,5 @@ require (
 
 require (
 	golang.org/x/sys v0.31.0 // indirect
-	golang.org/x/text v0.23.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
